@@ -367,6 +367,14 @@ function pictureOf(name, size, view) {
     switch (name) {
         case 'au-base': return mapPicture({ size, layer: caps.id, view });
         case 'au': return mapPicture({ size, layer: qAU.id, view, also: [caps.id], hide: ['Q2'], callouts: [Q2c(wide)] });
+        // (the zoom to Adelaide: the capitals over Greater Adelaide's SA1s by people, so the city's small areas come up
+        // as the map closes in and every frame has the coast and something drawn on it)
+        // (the SA1s' codes left off, as the quarters' hidden names are: the capitals keep theirs)
+        case 'au-zoom': {
+            const saved = p.annotations.filter((a) => a.data?.layer === ad.id).map((a) => [a, a.data.labelAt]);
+            for (const [a] of saved) a.data.labelAt = 'none';
+            return mapPicture({ size, layer: caps.id, view, also: [ad.id] }).finally(() => { for (const [a, v] of saved) { if (v === undefined) delete a.data.labelAt; else a.data.labelAt = v; } });
+        }
         case 'au-plain': return mapPicture({ size, layer: qAU.id, view, also: [caps.id], hide: ['Q2'] });
         case 'east': return mapPicture({ size, layer: qAU.id, view, also: [caps.id, towns.id] });
         case 'adl-base': return mapPicture({ size, layer: places.id, view });
@@ -374,7 +382,7 @@ function pictureOf(name, size, view) {
         default: throw new Error(name);
     }
 }
-const VIEWNAME = { 'au-base': 'au', au: 'au', 'au-plain': 'au', east: 'east', 'adl-base': 'adl', adl: 'adl', adlsw: 'adlsw' };
+const VIEWNAME = { 'au-base': 'au', 'au-zoom': 'au', au: 'au', 'au-plain': 'au', east: 'east', 'adl-base': 'adl', adl: 'adl', adlsw: 'adlsw' };
 if (STEPS.includes('stills')) {
     const dir = path.join(BUILD, 'stills');
     for (const [size, tag, px] of [['16:9', '16x9', 1920], ['1:1', '1x1', 1080]]) {
@@ -411,8 +419,9 @@ if (STEPS.includes('frames')) {
         await png(C.chartSVG(cs, capTable, size === '16:9' ? { width: 768, height: 432 } : { width: 580, height: 580 }).svg, px, path.join(dir, 'hold-compass.png'));
         if (process.env.COMPASS_ONLY) continue;   // (just the compass again)
         // moves: in to the east and back out (the quarters as on the national picture, Q2 named once close), and from
-        // the continent down to Adelaide over the national quarters
-        const moves = [['au-east', 'au', 'east', 'au-plain', 2.0], ['east-au', 'east', 'au', 'au-plain', 2.0], ['au-adl', 'au', 'adl', 'au-plain', 3.0], ['adl-adlsw', 'adl', 'adlsw', 'adl', 1.8], ['adlsw-adl', 'adlsw', 'adl', 'adl', 1.8]];
+        // the continent down to Adelaide over the capitals and Greater Adelaide's SA1s (the coast in every frame: over the
+        // national quarters the zoom passed through a second or two of nothing but the west quarter's fill)
+        const moves = [['au-east', 'au', 'east', 'au-plain', 2.0], ['east-au', 'east', 'au', 'au-plain', 2.0], ['au-adl', 'au', 'adl', 'au-zoom', 3.0], ['adl-adlsw', 'adl', 'adlsw', 'adl', 1.8], ['adlsw-adl', 'adlsw', 'adl', 'adl', 1.8]];
         const plan = { fps: FPS, size, holds: [...holds, 'compass'].map((h) => `hold-${h}.png`), moves: {} };
         for (const [name, a, b, pic, secs] of moves) {
             const n = Math.round(secs * FPS), md = path.join(dir, `move-${name}`); fs.mkdirSync(md, { recursive: true });
