@@ -1,0 +1,325 @@
+{
+ "australia": {
+  "value": "population",
+  "source": "Australia by SA2 (Estimated resident population)",
+  "places": 2843,
+  "total": 27608504,
+  "angle": 36,
+  "within": true,
+  "dev_pct": 0.03,
+  "tolerance_pct": 0.5,
+  "quarters": [
+   {
+    "key": "Q1",
+    "side": "north",
+    "bisector": 0.4,
+    "population": 6899125.32,
+    "share_pct": 24.99,
+    "area_km2": 2394756.8,
+    "area_pct": 31.09,
+    "per_km2": 2.9
+   },
+   {
+    "key": "Q2",
+    "side": "east",
+    "bisector": 91.2,
+    "population": 6902945.93,
+    "share_pct": 25,
+    "area_km2": 30864.1,
+    "area_pct": 0.4,
+    "per_km2": 223.7
+   },
+   {
+    "key": "Q3",
+    "side": "south",
+    "bisector": 180.4,
+    "population": 6894972.07,
+    "share_pct": 24.97,
+    "area_km2": 198565.1,
+    "area_pct": 2.58,
+    "per_km2": 34.7
+   },
+   {
+    "key": "Q4",
+    "side": "west",
+    "bisector": 271.2,
+    "population": 6911460.68,
+    "share_pct": 25.03,
+    "area_km2": 5077584,
+    "area_pct": 65.93,
+    "per_km2": 1.4
+   }
+  ],
+  "ratio": 164.51,
+  "area_km2": 7701770,
+  "lines": [
+   {
+    "key": "Line 1",
+    "bearing": 135.4
+   },
+   {
+    "key": "Line 2",
+    "bearing": 46.2
+   }
+  ],
+  "G": {
+   "lat": -25.77472,
+   "lng": 134.29497
+  },
+  "P": {
+   "lat": -33.36427,
+   "lng": 144.62029
+  },
+  "Q": {
+   "lat": -34.17045,
+   "lng": 149.48914
+  },
+  "distances_km": {
+   "G_Q": 1732.8,
+   "G_P": 1306.1,
+   "P_Q": 458.9
+  },
+  "bearing_G_Q": 126.2,
+  "outline": "Australia by SA2",
+  "words": "Four quarters of 27,608,504 population each within 0.03 points of 25%, split by two lines at right angles crossing at Q. The east quarter, Q2, has its 6,902,946 population on 0.4% of the land (30,864 km²); the west quarter, Q4, covers 65.93%: 164.51 times the area. G, the centre of the area, is 1,732.8 km from Q and 1,306.1 km from P, the centre of the population.",
+  "smallest": {
+   "key": "Q2",
+   "side": "east",
+   "area_pct": 0.4,
+   "area_km2": 30864.1
+  },
+  "largest": {
+   "key": "Q4",
+   "side": "west",
+   "area_pct": 65.93,
+   "area_km2": 5077584
+  },
+  "areas": 2450,
+  "parts": 2877,
+  "people_source": "ABS estimated resident population, 30 June 2025 (built-in public data, SA2)",
+  "capitals": [
+   {
+    "city": "Sydney",
+    "people": 5638830,
+    "bearing": 122.9,
+    "km": 1860,
+    "quarter": "Q2"
+   },
+   {
+    "city": "Melbourne",
+    "people": 5435590,
+    "bearing": 145.7,
+    "km": 1673,
+    "quarter": "Q3"
+   },
+   {
+    "city": "Brisbane",
+    "people": 2833524,
+    "bearing": 100,
+    "km": 1870,
+    "quarter": "Q1"
+   },
+   {
+    "city": "Perth",
+    "people": 2452765,
+    "bearing": 244.7,
+    "km": 1919,
+    "quarter": "Q4"
+   },
+   {
+    "city": "Adelaide",
+    "people": 1491015,
+    "bearing": 159,
+    "km": 1098,
+    "quarter": "Q4"
+   },
+   {
+    "city": "Canberra",
+    "people": 484630,
+    "bearing": 130.3,
+    "km": 1767,
+    "quarter": "Q3"
+   },
+   {
+    "city": "Hobart",
+    "people": 255250,
+    "bearing": 151.3,
+    "km": 2241,
+    "quarter": "Q3"
+   },
+   {
+    "city": "Darwin",
+    "people": 159284,
+    "bearing": 345.6,
+    "km": 1524,
+    "quarter": "Q1"
+   }
+  ],
+  "people_from_G_pct": {
+   "north-east": 3.8,
+   "south-east": 84.2,
+   "south-west": 10.7,
+   "north-west": 1.2
+  }
+ },
+ "adelaide": {
+  "value": "people",
+  "source": "Greater Adelaide by SA1 (People in each SA1, 2021 Census)",
+  "places": {
+   "Glenelg": "Q3",
+   "Port Adelaide": "Q4",
+   "Salisbury": "Q4",
+   "Modbury": "Q1",
+   "Lobethal": "Q1",
+   "Mount Barker": "Q2",
+   "McLaren Vale": "Q2",
+   "Noarlunga": "Q3"
+  },
+  "total": 1386882,
+  "angle": 71.5,
+  "within": true,
+  "dev_pct": 0.11,
+  "tolerance_pct": 0.5,
+  "quarters": [
+   {
+    "key": "Q1",
+    "side": "north-east",
+    "bisector": 63.6,
+    "people": 345167,
+    "share_pct": 24.89,
+    "area_km2": 1088.3,
+    "area_pct": 33.38,
+    "per_km2": 317.2
+   },
+   {
+    "key": "Q2",
+    "side": "south-east",
+    "bisector": 153.6,
+    "people": 348290,
+    "share_pct": 25.11,
+    "area_km2": 1317.6,
+    "area_pct": 40.42,
+    "per_km2": 264.3
+   },
+   {
+    "key": "Q3",
+    "side": "south-west",
+    "bisector": 243.6,
+    "people": 345167,
+    "share_pct": 24.89,
+    "area_km2": 196.5,
+    "area_pct": 6.03,
+    "per_km2": 1756.2
+   },
+   {
+    "key": "Q4",
+    "side": "north-west",
+    "bisector": 333.6,
+    "people": 348258,
+    "share_pct": 25.11,
+    "area_km2": 657.6,
+    "area_pct": 20.17,
+    "per_km2": 529.6
+   }
+  ],
+  "ratio": 6.7,
+  "area_km2": 3260.1,
+  "lines": [
+   {
+    "key": "Line 1",
+    "bearing": 108.6
+   },
+   {
+    "key": "Line 2",
+    "bearing": 18.6
+   }
+  ],
+  "G": {
+   "lat": -34.91948,
+   "lng": 138.71859
+  },
+  "P": {
+   "lat": -34.91055,
+   "lng": 138.61252
+  },
+  "Q": {
+   "lat": -34.90489,
+   "lng": 138.60841
+  },
+  "distances_km": {
+   "G_Q": 10.2,
+   "G_P": 9.7,
+   "P_Q": 0.7
+  },
+  "bearing_G_Q": 279.1,
+  "outline": "Greater Adelaide by SA1",
+  "words": "Four quarters of 1,386,882 people each within 0.11 points of 25%, split by two lines at right angles crossing at Q. The south-west quarter, Q3, has its 345,167 people on 6.03% of the land (197 km²); the south-east quarter, Q2, covers 40.42%: 6.7 times the area. G, the centre of the area, is 10.2 km from Q and 9.7 km from P, the centre of the people.",
+  "smallest": {
+   "key": "Q3",
+   "side": "south-west",
+   "area_pct": 6.03,
+   "area_km2": 196.5
+  },
+  "largest": {
+   "key": "Q2",
+   "side": "south-east",
+   "area_pct": 40.42,
+   "area_km2": 1317.6
+  },
+  "areas": 3219,
+  "parts": 3221,
+  "sa1s_with_people": 3149,
+  "mesh_blocks": 15797,
+  "people_source": "ABS 2021 Census Mesh Block Counts (usual residents), added up to SA1"
+ },
+ "grid_check": {
+  "source": "ABS Australian population grid 2025 (1 km cells, ERP at 30 June 2025)",
+  "cells": 286827,
+  "cells_used": 286764,
+  "people": 27613318,
+  "people_used": 27608173,
+  "quarters": [
+   {
+    "key": "Q1",
+    "side": "north",
+    "share_pct": 24.96,
+    "area_km2": 2379572.7,
+    "area_pct": 30.9
+   },
+   {
+    "key": "Q2",
+    "side": "east",
+    "share_pct": 25.04,
+    "area_km2": 29486.5,
+    "area_pct": 0.38
+   },
+   {
+    "key": "Q3",
+    "side": "south",
+    "share_pct": 24.96,
+    "area_km2": 198098.6,
+    "area_pct": 2.57
+   },
+   {
+    "key": "Q4",
+    "side": "west",
+    "share_pct": 25.04,
+    "area_km2": 5094612.2,
+    "area_pct": 66.15
+   }
+  ],
+  "ratio": 172.78,
+  "dev_pct": 0.04,
+  "angle": 36,
+  "distances": {
+   "G_Q": 1735.3,
+   "G_P": 1306.4,
+   "P_Q": 461.6
+  },
+  "Q": [
+   -34.1638,
+   149.5252
+  ]
+ },
+ "hexagons_50km": "see australia-as-hexes: the same split on its 3,760 hexagons gives the east quarter 0.59% of the land and the west 63.36% (ratio 107.55); hexagons overhang the coast, so their land is 8.27 million km2 against 7.69 million for the SA2s"
+}
